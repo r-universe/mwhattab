@@ -5,3 +5,6 @@
 [submodule "TSQLEM"]
 	path = TSQLEM
 	url = https://github.com/cran/TSQLEM
+[submodule "gamME"]
+	path = gamME
+	url = https://github.com/cran/gamME
